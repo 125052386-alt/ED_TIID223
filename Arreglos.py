@@ -43,6 +43,16 @@ tamaño=int(input("Ingrese el tamaño del arreglo: "))
     arreglo.append(valor)
 print(arreglo) """
 
-valor1 = int(input("Ingrese el valor 1: "))
+valor1 = int(input("Ingrese el valor 0: "))
 arreglo.append(valor1)
 print(arreglo)
+
+
+
+
+
+
+
+
+
+
